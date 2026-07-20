@@ -41,3 +41,11 @@ replay_*.log
 
 # claude code
 .claude/
+
+# personal design workspace (source art, exported staging textures, extracted vanilla
+# assets used for reference) - not part of the mod itself, which lives under src/
+/Head Textures/
+/Images/
+/TEXTURES/
+/Indicator.png
+*.af
